@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard - Labour Management System</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="logo">
+                <a href="index.html">
+                    <img src="img/logo.svg" alt="Labour Management System Logo" style="height: 40px;">
+                </a>
+            </div>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="#" id="logoutBtn">Logout</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section id="dashboard">
+            <h2 id="welcome-message">Welcome, User!</h2>
+
+            <!-- Customer Dashboard -->
+            <div id="customer-dashboard" class="dashboard-section">
+                <h3>My Bookings</h3>
+                <div id="customer-bookings"></div>
+            </div>
+
+            <!-- Labour Dashboard -->
+            <div id="labour-dashboard" class="dashboard-section">
+                <h3>My Profile</h3>
+                <div id="labour-profile"></div>
+                <h3>My Bookings</h3>
+                <div id="labour-bookings"></div>
+            </div>
+
+            <!-- Dealer Dashboard -->
+            <div id="dealer-dashboard" class="dashboard-section">
+                <h3>My Profile</h3>
+                <div id="dealer-profile"></div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 Labour Management System. All rights reserved.</p>
+    </footer>
+
+    <script src="js/dashboard.js"></script>
+</body>
+</html>
